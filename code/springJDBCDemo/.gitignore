@@ -1,0 +1,12 @@
+# Maven
+target/
+notes/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+
+# Logs
+*.log
+
